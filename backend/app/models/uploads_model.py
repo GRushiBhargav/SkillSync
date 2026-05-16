@@ -23,5 +23,6 @@ class Resume(Base):
     id = Column(String, primary_key=True, default=generate_uuid)
     resume_name = Column(String, nullable=False)
     resume_url = Column(String, nullable=False)
+    resume_text = Column(Text, nullable=True)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
     status = Column(String, nullable=False, default="uploaded")
