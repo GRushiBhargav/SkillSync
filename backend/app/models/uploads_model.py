@@ -8,7 +8,7 @@ def generate_uuid():
     return str(uuid.uuid4())
 
 
-class JobDescription(Base):  
+class JobDescription(Base):
     __tablename__ = "job_descriptions"
 
     id = Column(String, primary_key=True, default=generate_uuid)
@@ -17,7 +17,7 @@ class JobDescription(Base):
     status = Column(String, nullable=False, default="uploaded")
 
 
-class Resume(Base):  
+class Resume(Base):
     __tablename__ = "resumes"
 
     id = Column(String, primary_key=True, default=generate_uuid)

@@ -24,6 +24,6 @@ def get_db():
 # Test the database connection
 try:
     with engine.connect() as connection:
-        print("✓ Database connection successful")
+        print("[OK] Database connection successful")
 except Exception as e:
-    print(f"✗ Database connection failed: {e}")
+    print(f"[FAIL] Database connection failed: {e}")

@@ -26,7 +26,7 @@ async def upload_resume_and_jd(
 
     # Validate JD and resume
     try:
-        valitate_jd = JobDescription(description=jd)
+        valitate_jd = JobDescriptionInput(description=jd)
     except Exception as e:
         raise HTTPException(
             status_code=400, detail=f"Invalid job description: {str(e)}"
@@ -66,12 +66,11 @@ async def upload_resume_and_jd(
         db.commit()
         db.refresh(resume_record)
     except Exception as e:
+        resume_record.status = "text_extraction_failed"
+        db.commit()
         raise HTTPException(
             status_code=500, detail=f"Failed to extract text from resume: {str(e)}"
         )
-        resume_record.status = "text_extraction_failed"
-        db.commit()
-        db.refresh(resume_record)
 
     return UploadResponse(
         message="Upload successful",

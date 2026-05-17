@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run *)",
+      "Bash(Remove-Item \"c:\\\\Users\\\\RUSHI\\\\OneDrive\\\\Desktop\\\\Job-Matching-Engin\\\\alembic\\\\versions\\\\e36f91952c29_add_extracted_data_columns.py\")",
+      "Bash(del \"c:\\\\Users\\\\RUSHI\\\\OneDrive\\\\Desktop\\\\Job-Matching-Engin\\\\alembic\\\\versions\\\\e36f91952c29_add_extracted_data_columns.py\")"
+    ]
+  }
+}

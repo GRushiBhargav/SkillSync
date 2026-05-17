@@ -1,4 +1,5 @@
 from pydantic import BaseModel, field_validator
+from typing import Optional
 
 
 class JobDescriptionInput(BaseModel):
@@ -9,7 +10,7 @@ class JobDescriptionInput(BaseModel):
     def validate_description(cls, value):
         if not value.strip():
             raise ValueError("JD cannot be empty.")
-        if len(value) < 50:  
+        if len(value) < 50:
             raise ValueError("JD too short to be valid.")
         return value.strip()
 
