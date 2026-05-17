@@ -1,1 +1,1 @@
-from .uploads_model import Resume, JobDescription, generate_uuid
+from .uploads_model import Resume, JobDescription, generate_uuid, Extraction

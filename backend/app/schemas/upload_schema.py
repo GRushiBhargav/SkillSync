@@ -20,3 +20,4 @@ class UploadResponse(BaseModel):
     job_id: str
     resume_id: str
     redirect_url: str
+    warnings: Optional[list[str]] = []

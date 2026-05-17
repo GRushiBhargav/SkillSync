@@ -13,3 +13,4 @@ backend/storage/jbs/*
 !backend/storage/resumes/.gitkeep
 !backend/storage/jds/.gitkeep
 *.db
+.env
